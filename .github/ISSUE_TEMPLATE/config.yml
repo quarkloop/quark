@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://quarkloop.com/docs
+    about: Install, set up and use Quark.
+  - name: Troubleshooting
+    url: https://quarkloop.com/docs/troubleshooting
+    about: Fixes for common problems.

@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "released": "2026-12-15",
+    "notes": "https://github.com/quarkloop/quark/releases/tag/v0.1.0",
+    "linux": {
+      "deb": {"url": "https://github.com/quarkloop/quark/releases/download/v0.1.0/quark_0.1.0_amd64.deb", "sha256": "183426e2501e24bf8870881ab770c593f8bea2dd6983c234b381ce63dde7d442", "size": 204711370},
+      "rpm": {"url": "https://github.com/quarkloop/quark/releases/download/v0.1.0/quark-0.1.0-1.x86_64.rpm", "sha256": "6c9004cea79e5a3d7ab7a35a303237ea1580de79a2d68cc096d78da2d912f5b4", "size": 227033752}
+    }
+  },
+  "versions": []
+}
